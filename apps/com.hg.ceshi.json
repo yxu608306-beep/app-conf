@@ -6,7 +6,15 @@
   "minVersion": "2.2.0",
   "latestVersion": "2.2.0",
   "msg": "发现新版本，请更新后继续使用。",
-  "downloadUrl": "123",
+  "downloadUrl": "https:\/\/drive.uc.cn\/s\/ff62eb88667a4",
   "notice": "测试",
-  "noticeMode": "always"
+  "noticeMode": "always",
+  "extDomains": [],
+  "url": "",
+  "noticeBtnText": "",
+  "noticeBtnUrl": "",
+  "splashImage": "",
+  "splashLink": "",
+  "floatText": "",
+  "floatUrl": ""
 }
