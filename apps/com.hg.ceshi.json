@@ -2,11 +2,11 @@
   "name": "火锅兔",
   "disabled": false,
   "disabledMsg": "",
-  "forceUpdate": false,
+  "forceUpdate": true,
   "minVersion": "2.2.0",
   "latestVersion": "2.2.0",
   "msg": "发现新版本，请更新后继续使用。",
-  "downloadUrl": "",
+  "downloadUrl": "123",
   "notice": "测试",
   "noticeMode": "always"
 }
