@@ -7,6 +7,6 @@
   "latestVersion": "2.2.0",
   "msg": "发现新版本，请更新后继续使用。",
   "downloadUrl": "",
-  "notice": "",
-  "noticeMode": "once"
+  "notice": "测试",
+  "noticeMode": "always"
 }
