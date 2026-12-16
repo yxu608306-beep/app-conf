@@ -1,0 +1,8 @@
+{
+  "name": "星云托管",
+  "version": "1.0.0",
+  "mode": "url",
+  "url": "https:\/\/auto.fuguigo.com",
+  "splashSeconds": 2,
+  "sigCheck": true
+}
